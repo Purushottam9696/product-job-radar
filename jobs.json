@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_synced": "2026-12-05T05:23:12.101749",
+    "last_synced": "2026-12-05T14:56:38.641315",
     "total_jobs": 2889,
     "total_companies_tracked": 30,
-    "new_jobs_count": 11
+    "new_jobs_count": 0
   },
   "jobs": [
     {
@@ -14284,7 +14284,7 @@
       "company_rating": 4.4,
       "ats": "Greenhouse",
       "first_seen": "2026-12-05T05:23:12.101749",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_databricks_8922947002",
@@ -23629,7 +23629,7 @@
       "company_rating": 4.4,
       "ats": "Greenhouse",
       "first_seen": "2026-12-05T05:23:12.101749",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_databricks_8716192002",
@@ -28114,7 +28114,7 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-12-05T05:23:12.101749",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_airbnb_7107054",
@@ -33049,7 +33049,7 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-12-05T05:23:12.101749",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_cloudflare_8223672",
@@ -33199,7 +33199,7 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-12-05T05:23:12.101749",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_cloudflare_8306604",
@@ -34129,7 +34129,7 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-12-05T05:23:12.101749",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_cloudflare_8147174",
@@ -37759,7 +37759,7 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-12-05T05:23:12.101749",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_dropbox_8411745",
@@ -37774,7 +37774,7 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-12-05T05:23:12.101749",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_dropbox_8371077",
@@ -40714,7 +40714,7 @@
       "company_rating": 4.4,
       "ats": "Greenhouse",
       "first_seen": "2026-12-05T05:23:12.101749",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_gitlab_8932489002",
@@ -40744,7 +40744,7 @@
       "company_rating": 4.4,
       "ats": "Greenhouse",
       "first_seen": "2026-12-05T05:23:12.101749",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_gitlab_8742248002",
@@ -40849,7 +40849,7 @@
       "company_rating": 4.4,
       "ats": "Greenhouse",
       "first_seen": "2026-12-05T05:23:12.101749",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_gitlab_8623389002",
