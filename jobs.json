@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_synced": "2026-12-12T21:20:08.455316",
+    "last_synced": "2026-12-13T10:56:35.141938",
     "total_jobs": 2737,
     "total_companies_tracked": 30,
-    "new_jobs_count": 2
+    "new_jobs_count": 0
   },
   "jobs": [
     {
@@ -8434,7 +8434,7 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-12-12T21:20:08.455316",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_stripe_8318509",
@@ -35689,7 +35689,7 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-12-12T21:20:08.455316",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_cloudflare_8164649",
