@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_synced": "2026-12-19T11:15:50.936193",
+    "last_synced": "2026-12-19T16:18:01.335275",
     "total_jobs": 2708,
     "total_companies_tracked": 30,
-    "new_jobs_count": 1
+    "new_jobs_count": 0
   },
   "jobs": [
     {
@@ -37669,7 +37669,7 @@
       "company_rating": 4.4,
       "ats": "Greenhouse",
       "first_seen": "2026-12-19T11:15:50.936193",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_gitlab_8586632002",
