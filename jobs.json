@@ -1,26 +1,11 @@
 {
   "metadata": {
-    "last_synced": "2026-12-20T20:56:45.714654",
+    "last_synced": "2026-12-21T03:17:54.372889",
     "total_jobs": 2706,
     "total_companies_tracked": 30,
-    "new_jobs_count": 1
+    "new_jobs_count": 3
   },
   "jobs": [
-    {
-      "id": "gh_stripe_8138044",
-      "company": "Stripe",
-      "title": "Account Executive, AI Sales",
-      "location": "San Francisco, CA",
-      "department": "1654 Account Executives (AI)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8138044",
-      "updated_at": "2026-12-15T17:31:45-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
-      "is_new": false
-    },
     {
       "id": "gh_stripe_8332467",
       "company": "Stripe",
@@ -34,6 +19,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-11-06T22:34:04.924696",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8138044",
+      "company": "Stripe",
+      "title": "Account Executive, AI Sales",
+      "location": "San Francisco, CA",
+      "department": "1654 Account Executives (AI)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8138044",
+      "updated_at": "2026-12-15T17:31:45-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-10-16T17:42:19.426555",
       "is_new": false
     },
     {
@@ -277,21 +277,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8110261",
-      "company": "Stripe",
-      "title": "Account Executive, Enterprise - Hunter",
-      "location": "San Francisco, Seattle, Remote",
-      "department": "1175 Enterprise - Account Executives (NA)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8110261",
-      "updated_at": "2026-12-15T17:31:44-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-12-11T08:46:42.806900",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_7930343",
       "company": "Stripe",
       "title": "Account Executive, Enterprise - Hunter",
@@ -304,6 +289,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-12-04T09:25:05.470350",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8110261",
+      "company": "Stripe",
+      "title": "Account Executive, Enterprise - Hunter",
+      "location": "San Francisco, Seattle, Remote",
+      "department": "1175 Enterprise - Account Executives (NA)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8110261",
+      "updated_at": "2026-12-15T17:31:44-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-11T08:46:42.806900",
       "is_new": false
     },
     {
@@ -862,12 +862,12 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8412977",
+      "id": "gh_stripe_8412983",
       "company": "Stripe",
       "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
-      "location": "NYC, SF",
+      "location": "SF, NYC",
       "department": "1642 Product Sales - MaaS",
-      "url": "https://stripe.com/jobs/search?gh_jid=8412977",
+      "url": "https://stripe.com/jobs/search?gh_jid=8412983",
       "updated_at": "2026-12-15T17:31:52-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
@@ -877,12 +877,12 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8412983",
+      "id": "gh_stripe_8412977",
       "company": "Stripe",
       "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
-      "location": "SF, NYC",
+      "location": "NYC, SF",
       "department": "1642 Product Sales - MaaS",
-      "url": "https://stripe.com/jobs/search?gh_jid=8412983",
+      "url": "https://stripe.com/jobs/search?gh_jid=8412977",
       "updated_at": "2026-12-15T17:31:52-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
@@ -959,21 +959,6 @@
       "department": "1642 Product Sales - MaaS",
       "url": "https://stripe.com/jobs/search?gh_jid=8213481",
       "updated_at": "2026-12-15T17:30:23-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
-      "is_new": false
-    },
-    {
-      "id": "gh_stripe_8174141",
-      "company": "Stripe",
-      "title": "Account Executive Product - Global Selling",
-      "location": "Sydney Or Melbourne",
-      "department": "1640 Product Sales - Payments",
-      "url": "https://stripe.com/jobs/search?gh_jid=8174141",
-      "updated_at": "2026-12-15T17:30:20-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
       "company_rating": 4.2,
@@ -1162,21 +1147,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8190042",
-      "company": "Stripe",
-      "title": "Account Executive, Product Sales, Metronome",
-      "location": "US-NYC",
-      "department": "1644 Product Sales - Prime Billing",
-      "url": "https://stripe.com/jobs/search?gh_jid=8190042",
-      "updated_at": "2026-12-15T17:31:46-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8154295",
       "company": "Stripe",
       "title": "Account Executive, Product Sales, Metronome",
@@ -1189,6 +1159,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-10-29T03:39:31.278394",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8190042",
+      "company": "Stripe",
+      "title": "Account Executive, Product Sales, Metronome",
+      "location": "US-NYC",
+      "department": "1644 Product Sales - Prime Billing",
+      "url": "https://stripe.com/jobs/search?gh_jid=8190042",
+      "updated_at": "2026-12-15T17:31:46-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-10-16T17:42:19.426555",
       "is_new": false
     },
     {
@@ -1357,21 +1342,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8287918",
-      "company": "Stripe",
-      "title": "Account Executive, SMB Hunter",
-      "location": "Chicago",
-      "department": "1651 Velocity - Account Executives (NA)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8287918",
-      "updated_at": "2026-12-15T17:31:49-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-10T00:59:56.323038",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8330808",
       "company": "Stripe",
       "title": "Account Executive, SMB Hunter",
@@ -1384,6 +1354,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-12-03T14:13:16.903563",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8287918",
+      "company": "Stripe",
+      "title": "Account Executive, SMB Hunter",
+      "location": "Chicago",
+      "department": "1651 Velocity - Account Executives (NA)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8287918",
+      "updated_at": "2026-12-15T17:31:49-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-10T00:59:56.323038",
       "is_new": false
     },
     {
@@ -1657,6 +1642,21 @@
       "is_new": false
     },
     {
+      "id": "gh_stripe_8429423",
+      "company": "Stripe",
+      "title": "Account Executive, Strategic Accounts, Platforms",
+      "location": "Sydney Or Melbourne",
+      "department": "1195 Account Executives (APAC)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8429423",
+      "updated_at": "2026-12-20T21:07:32-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-21T03:17:54.372889",
+      "is_new": true
+    },
+    {
       "id": "gh_stripe_8284978",
       "company": "Stripe",
       "title": "Account Executive - Travel, Ticketing & Hospitality (Hunter)",
@@ -1687,21 +1687,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8267839",
-      "company": "Stripe",
-      "title": "Account Executive, Velocity Platforms (Hunter)",
-      "location": "Chicago, IL; New York, NY; San Francisco, CA",
-      "department": "1652 Platforms - Account Executives (NA)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8267839",
-      "updated_at": "2026-12-15T17:31:48-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-10-20T02:45:40.901021",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8304841",
       "company": "Stripe",
       "title": "Account Executive, Velocity Platforms (Hunter)",
@@ -1729,6 +1714,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-10-21T02:39:28.196065",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8267839",
+      "company": "Stripe",
+      "title": "Account Executive, Velocity Platforms (Hunter)",
+      "location": "Chicago, IL; New York, NY; San Francisco, CA",
+      "department": "1652 Platforms - Account Executives (NA)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8267839",
+      "updated_at": "2026-12-15T17:31:48-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-10-20T02:45:40.901021",
       "is_new": false
     },
     {
@@ -2482,21 +2482,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8352148",
-      "company": "Stripe",
-      "title": "Customer Success Manager",
-      "location": "Sydney",
-      "department": "1340 Customer Success Management",
-      "url": "https://stripe.com/jobs/search?gh_jid=8352148",
-      "updated_at": "2026-12-15T17:30:31-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-11T13:16:49.654307",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8465140",
       "company": "Stripe",
       "title": "Customer Success Manager",
@@ -2524,6 +2509,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-10-16T17:42:19.426555",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8352148",
+      "company": "Stripe",
+      "title": "Customer Success Manager",
+      "location": "Sydney",
+      "department": "1340 Customer Success Management",
+      "url": "https://stripe.com/jobs/search?gh_jid=8352148",
+      "updated_at": "2026-12-15T17:30:31-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-11T13:16:49.654307",
       "is_new": false
     },
     {
@@ -2572,12 +2572,12 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8469387",
+      "id": "gh_stripe_8469389",
       "company": "Stripe",
       "title": "Customer Success Manager (French-speaking)",
-      "location": "London",
+      "location": "Dublin",
       "department": "1340 Customer Success Management",
-      "url": "https://stripe.com/jobs/search?gh_jid=8469387",
+      "url": "https://stripe.com/jobs/search?gh_jid=8469389",
       "updated_at": "2026-12-15T17:30:37-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
@@ -2587,12 +2587,12 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8469389",
+      "id": "gh_stripe_8469387",
       "company": "Stripe",
       "title": "Customer Success Manager (French-speaking)",
-      "location": "Dublin",
+      "location": "London",
       "department": "1340 Customer Success Management",
-      "url": "https://stripe.com/jobs/search?gh_jid=8469389",
+      "url": "https://stripe.com/jobs/search?gh_jid=8469387",
       "updated_at": "2026-12-15T17:30:37-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
@@ -2707,13 +2707,13 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8194287",
+      "id": "gh_stripe_8194291",
       "company": "Stripe",
       "title": "Data Analyst, Intern",
-      "location": "Toronto",
+      "location": "New York, Seattle, South San Francisco HQ",
       "department": "5112 General University",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194287",
-      "updated_at": "2026-12-15T17:30:22-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+      "updated_at": "2026-12-15T17:31:47-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
       "company_rating": 4.2,
@@ -2722,13 +2722,13 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8194291",
+      "id": "gh_stripe_8194287",
       "company": "Stripe",
       "title": "Data Analyst, Intern",
-      "location": "New York, Seattle, South San Francisco HQ",
+      "location": "Toronto",
       "department": "5112 General University",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194291",
-      "updated_at": "2026-12-15T17:31:47-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194287",
+      "updated_at": "2026-12-15T17:30:22-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
       "company_rating": 4.2,
@@ -2782,21 +2782,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_7998031",
-      "company": "Stripe",
-      "title": "Deal Pricing",
-      "location": "Mexico City",
-      "department": "6444 Deal Pricing",
-      "url": "https://stripe.com/jobs/search?gh_jid=7998031",
-      "updated_at": "2026-12-15T17:30:13-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8387820",
       "company": "Stripe",
       "title": "Deal Pricing",
@@ -2809,6 +2794,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-11-30T17:53:28.882626",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_7998031",
+      "company": "Stripe",
+      "title": "Deal Pricing",
+      "location": "Mexico City",
+      "department": "6444 Deal Pricing",
+      "url": "https://stripe.com/jobs/search?gh_jid=7998031",
+      "updated_at": "2026-12-15T17:30:13-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-10-16T17:42:19.426555",
       "is_new": false
     },
     {
@@ -2857,18 +2857,18 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8396168",
+      "id": "gh_stripe_7958150",
       "company": "Stripe",
       "title": "Deal Strategist",
-      "location": "Dublin/London",
+      "location": "US-Remote",
       "department": "1510 Global Business Services",
-      "url": "https://stripe.com/jobs/search?gh_jid=8396168",
-      "updated_at": "2026-12-15T17:30:33-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=7958150",
+      "updated_at": "2026-12-15T17:31:43-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
       "company_rating": 4.2,
       "ats": "Greenhouse",
-      "first_seen": "2026-11-20T14:39:39.383291",
+      "first_seen": "2026-10-16T17:42:19.426555",
       "is_new": false
     },
     {
@@ -2887,18 +2887,18 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_7958150",
+      "id": "gh_stripe_8396168",
       "company": "Stripe",
       "title": "Deal Strategist",
-      "location": "US-Remote",
+      "location": "Dublin/London",
       "department": "1510 Global Business Services",
-      "url": "https://stripe.com/jobs/search?gh_jid=7958150",
-      "updated_at": "2026-12-15T17:31:43-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8396168",
+      "updated_at": "2026-12-15T17:30:33-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
       "company_rating": 4.2,
       "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
+      "first_seen": "2026-11-20T14:39:39.383291",
       "is_new": false
     },
     {
@@ -3397,21 +3397,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8330789",
-      "company": "Stripe",
-      "title": "Enterprise Account Executive - Grower",
-      "location": "Auckland, New Zealand",
-      "department": "1195 Account Executives (APAC)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8330789",
-      "updated_at": "2026-12-15T17:30:29-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-12T05:01:40.477743",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8336023",
       "company": "Stripe",
       "title": "Enterprise Account Executive - Grower",
@@ -3424,6 +3409,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-10-30T11:54:03.004359",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8330789",
+      "company": "Stripe",
+      "title": "Enterprise Account Executive - Grower",
+      "location": "Auckland, New Zealand",
+      "department": "1195 Account Executives (APAC)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8330789",
+      "updated_at": "2026-12-15T17:30:29-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-12T05:01:40.477743",
       "is_new": false
     },
     {
@@ -3937,18 +3937,18 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8477968",
+      "id": "gh_stripe_8112448",
       "company": "Stripe",
       "title": "Fraud Strategist",
-      "location": "London",
+      "location": "Chicago, Atlanta, San Francisco, Seattle, NYC, US-Remote, Toro",
       "department": "3134 Fraud Risk Strategy",
-      "url": "https://stripe.com/jobs/search?gh_jid=8477968",
-      "updated_at": "2026-12-16T12:51:25-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8112448",
+      "updated_at": "2026-12-15T17:31:44-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
       "company_rating": 4.2,
       "ats": "Greenhouse",
-      "first_seen": "2026-12-16T20:37:52.484308",
+      "first_seen": "2026-10-16T17:42:19.426555",
       "is_new": false
     },
     {
@@ -3967,18 +3967,18 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8112448",
+      "id": "gh_stripe_8477968",
       "company": "Stripe",
       "title": "Fraud Strategist",
-      "location": "Chicago, Atlanta, San Francisco, Seattle, NYC, US-Remote, Toro",
+      "location": "London",
       "department": "3134 Fraud Risk Strategy",
-      "url": "https://stripe.com/jobs/search?gh_jid=8112448",
-      "updated_at": "2026-12-15T17:31:44-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8477968",
+      "updated_at": "2026-12-16T12:51:25-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
       "company_rating": 4.2,
       "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
+      "first_seen": "2026-12-16T20:37:52.484308",
       "is_new": false
     },
     {
@@ -4279,7 +4279,7 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-12-20T20:56:45.714654",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_stripe_8393436",
@@ -5137,21 +5137,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8282171",
-      "company": "Stripe",
-      "title": "Integration Reliability Engineer, Technical Operations",
-      "location": "Singapore",
-      "department": "8278 MaaS APAC",
-      "url": "https://stripe.com/jobs/search?gh_jid=8282171",
-      "updated_at": "2026-12-15T17:30:26-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-13T04:17:34.933215",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8360332",
       "company": "Stripe",
       "title": "Integration Reliability Engineer, Technical Operations",
@@ -5164,6 +5149,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-11-17T01:20:02.324265",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8282171",
+      "company": "Stripe",
+      "title": "Integration Reliability Engineer, Technical Operations",
+      "location": "Singapore",
+      "department": "8278 MaaS APAC",
+      "url": "https://stripe.com/jobs/search?gh_jid=8282171",
+      "updated_at": "2026-12-15T17:30:26-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-13T04:17:34.933215",
       "is_new": false
     },
     {
@@ -5287,21 +5287,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8368638",
-      "company": "Stripe",
-      "title": "Large User Sales Managers, Platform Partnerships",
-      "location": "New York, NY; Chicago, IL or San Francisco, CA",
-      "department": "1170 GEO Sales HQ (NA)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8368638",
-      "updated_at": "2026-12-15T17:31:51-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-10T22:40:48.319233",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8209647",
       "company": "Stripe",
       "title": "Large User Sales Managers, Platform Partnerships",
@@ -5314,6 +5299,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-10-16T17:42:19.426555",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8368638",
+      "company": "Stripe",
+      "title": "Large User Sales Managers, Platform Partnerships",
+      "location": "New York, NY; Chicago, IL or San Francisco, CA",
+      "department": "1170 GEO Sales HQ (NA)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8368638",
+      "updated_at": "2026-12-15T17:31:51-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-10T22:40:48.319233",
       "is_new": false
     },
     {
@@ -5632,13 +5632,13 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8152136",
+      "id": "gh_stripe_8154304",
       "company": "Stripe",
       "title": "Manager, Technical Account Management",
-      "location": "San Francisco or Seattle",
+      "location": "Toronto",
       "department": "4130 Technical Account Management, Support & Services - AMER",
-      "url": "https://stripe.com/jobs/search?gh_jid=8152136",
-      "updated_at": "2026-12-15T17:31:45-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8154304",
+      "updated_at": "2026-12-15T17:30:18-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
       "company_rating": 4.2,
@@ -5647,13 +5647,13 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8154304",
+      "id": "gh_stripe_8152136",
       "company": "Stripe",
       "title": "Manager, Technical Account Management",
-      "location": "Toronto",
+      "location": "San Francisco or Seattle",
       "department": "4130 Technical Account Management, Support & Services - AMER",
-      "url": "https://stripe.com/jobs/search?gh_jid=8154304",
-      "updated_at": "2026-12-15T17:30:18-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8152136",
+      "updated_at": "2026-12-15T17:31:45-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
       "company_rating": 4.2,
@@ -6322,12 +6322,12 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8405752",
+      "id": "gh_stripe_8405746",
       "company": "Stripe",
       "title": "Payments Performance Strategist",
-      "location": "London",
+      "location": "Dublin",
       "department": "1342 Payment Performance",
-      "url": "https://stripe.com/jobs/search?gh_jid=8405752",
+      "url": "https://stripe.com/jobs/search?gh_jid=8405746",
       "updated_at": "2026-12-15T17:30:34-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
@@ -6337,12 +6337,12 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8405746",
+      "id": "gh_stripe_8405752",
       "company": "Stripe",
       "title": "Payments Performance Strategist",
-      "location": "Dublin",
+      "location": "London",
       "department": "1342 Payment Performance",
-      "url": "https://stripe.com/jobs/search?gh_jid=8405746",
+      "url": "https://stripe.com/jobs/search?gh_jid=8405752",
       "updated_at": "2026-12-15T17:30:34-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
@@ -6697,21 +6697,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8448104",
-      "company": "Stripe",
-      "title": "Product Designer, Revenue",
-      "location": "US / Canada",
-      "department": "8811 Product Design",
-      "url": "https://stripe.com/jobs/search?gh_jid=8448104",
-      "updated_at": "2026-12-17T14:26:09-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-12-09T03:05:51.258575",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8485545",
       "company": "Stripe",
       "title": "Product Designer, Revenue",
@@ -6724,6 +6709,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-12-17T21:38:32.737888",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8448104",
+      "company": "Stripe",
+      "title": "Product Designer, Revenue",
+      "location": "US / Canada",
+      "department": "8811 Product Design",
+      "url": "https://stripe.com/jobs/search?gh_jid=8448104",
+      "updated_at": "2026-12-17T14:26:09-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-09T03:05:51.258575",
       "is_new": false
     },
     {
@@ -7672,21 +7672,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8210218",
-      "company": "Stripe",
-      "title": "Renewals Specialist",
-      "location": "Chicago",
-      "department": "1341 Renewals",
-      "url": "https://stripe.com/jobs/search?gh_jid=8210218",
-      "updated_at": "2026-12-15T17:31:47-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-13T23:03:42.378240",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8432344",
       "company": "Stripe",
       "title": "Renewals Specialist",
@@ -7699,6 +7684,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-12-02T09:50:27.947904",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8210218",
+      "company": "Stripe",
+      "title": "Renewals Specialist",
+      "location": "Chicago",
+      "department": "1341 Renewals",
+      "url": "https://stripe.com/jobs/search?gh_jid=8210218",
+      "updated_at": "2026-12-15T17:31:47-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-13T23:03:42.378240",
       "is_new": false
     },
     {
@@ -7972,21 +7972,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8326189",
-      "company": "Stripe",
-      "title": "Sales Manager, Billing",
-      "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
-      "department": "1641 Product Sales - RFA ex Billing",
-      "url": "https://stripe.com/jobs/search?gh_jid=8326189",
-      "updated_at": "2026-12-15T17:31:50-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-10-30T03:42:37.127897",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8156998",
       "company": "Stripe",
       "title": "Sales Manager, Billing",
@@ -7999,6 +7984,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-10-16T17:42:19.426555",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8326189",
+      "company": "Stripe",
+      "title": "Sales Manager, Billing",
+      "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
+      "department": "1641 Product Sales - RFA ex Billing",
+      "url": "https://stripe.com/jobs/search?gh_jid=8326189",
+      "updated_at": "2026-12-15T17:31:50-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-10-30T03:42:37.127897",
       "is_new": false
     },
     {
@@ -8722,13 +8722,13 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8130883",
+      "id": "gh_stripe_8130867",
       "company": "Stripe",
       "title": "Software Engineer, Intern",
-      "location": "Singapore",
+      "location": "London",
       "department": "5112 General University",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130883",
-      "updated_at": "2026-12-15T17:30:17-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130867",
+      "updated_at": "2026-12-15T17:30:16-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
       "company_rating": 4.2,
@@ -8737,13 +8737,13 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8130867",
+      "id": "gh_stripe_8130883",
       "company": "Stripe",
       "title": "Software Engineer, Intern",
-      "location": "London",
+      "location": "Singapore",
       "department": "5112 General University",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130867",
-      "updated_at": "2026-12-15T17:30:16-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130883",
+      "updated_at": "2026-12-15T17:30:17-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
       "company_rating": 4.2,
@@ -8842,21 +8842,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8130876",
-      "company": "Stripe",
-      "title": "Software Engineer, New Grad",
-      "location": "Bangalore",
-      "department": "5112 General University",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130876",
-      "updated_at": "2026-12-15T17:30:16-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-12-06T23:46:28.430453",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8130922",
       "company": "Stripe",
       "title": "Software Engineer, New Grad",
@@ -8872,13 +8857,43 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8130881",
+      "id": "gh_stripe_8202299",
       "company": "Stripe",
       "title": "Software Engineer, New Grad",
-      "location": "Dublin",
+      "location": "Taiwan",
       "department": "5112 General University",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130881",
-      "updated_at": "2026-12-15T17:30:17-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8202299",
+      "updated_at": "2026-12-15T17:30:22-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-10-23T10:45:17.417632",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8130876",
+      "company": "Stripe",
+      "title": "Software Engineer, New Grad",
+      "location": "Bangalore",
+      "department": "5112 General University",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130876",
+      "updated_at": "2026-12-15T17:30:16-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-06T23:46:28.430453",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8128744",
+      "company": "Stripe",
+      "title": "Software Engineer, New Grad",
+      "location": "San Francisco, Seattle, New York",
+      "department": "5112 General University",
+      "url": "https://stripe.com/jobs/search?gh_jid=8128744",
+      "updated_at": "2026-12-15T17:31:45-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
       "company_rating": 4.2,
@@ -8902,33 +8917,18 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8128744",
+      "id": "gh_stripe_8130881",
       "company": "Stripe",
       "title": "Software Engineer, New Grad",
-      "location": "San Francisco, Seattle, New York",
+      "location": "Dublin",
       "department": "5112 General University",
-      "url": "https://stripe.com/jobs/search?gh_jid=8128744",
-      "updated_at": "2026-12-15T17:31:45-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130881",
+      "updated_at": "2026-12-15T17:30:17-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-10-16T17:42:19.426555",
-      "is_new": false
-    },
-    {
-      "id": "gh_stripe_8202299",
-      "company": "Stripe",
-      "title": "Software Engineer, New Grad",
-      "location": "Taiwan",
-      "department": "5112 General University",
-      "url": "https://stripe.com/jobs/search?gh_jid=8202299",
-      "updated_at": "2026-12-15T17:30:22-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-10-23T10:45:17.417632",
       "is_new": false
     },
     {
@@ -9097,21 +9097,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8089353",
-      "company": "Stripe",
-      "title": "Software Engineer, Vulnerability Management",
-      "location": "US - Remote",
-      "department": "8611 Security Analytics",
-      "url": "https://stripe.com/jobs/search?gh_jid=8089353",
-      "updated_at": "2026-12-15T17:31:44-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8384567",
       "company": "Stripe",
       "title": "Software Engineer, Vulnerability Management",
@@ -9124,6 +9109,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-11-13T23:03:42.378240",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8089353",
+      "company": "Stripe",
+      "title": "Software Engineer, Vulnerability Management",
+      "location": "US - Remote",
+      "department": "8611 Security Analytics",
+      "url": "https://stripe.com/jobs/search?gh_jid=8089353",
+      "updated_at": "2026-12-15T17:31:44-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-10-16T17:42:19.426555",
       "is_new": false
     },
     {
@@ -9172,21 +9172,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8477560",
-      "company": "Stripe",
-      "title": "Solutions Architect, Canada",
-      "location": "Toronto, Canada",
-      "department": "1151 Solutions Architecture (AMER)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8477560",
-      "updated_at": "2026-12-17T16:21:02-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-12-17T21:38:32.737888",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8477562",
       "company": "Stripe",
       "title": "Solutions Architect, Canada",
@@ -9199,6 +9184,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-12-16T10:39:43.630675",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8477560",
+      "company": "Stripe",
+      "title": "Solutions Architect, Canada",
+      "location": "Toronto, Canada",
+      "department": "1151 Solutions Architecture (AMER)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8477560",
+      "updated_at": "2026-12-17T16:21:02-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-17T21:38:32.737888",
       "is_new": false
     },
     {
@@ -10147,12 +10147,27 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8356912",
+      "id": "gh_stripe_8174963",
       "company": "Stripe",
       "title": "Staff Security Engineer, Abuse Control",
-      "location": "Bucharest",
+      "location": "Dublin",
       "department": "8611 Security Analytics",
-      "url": "https://stripe.com/jobs/search?gh_jid=8356912",
+      "url": "https://stripe.com/jobs/search?gh_jid=8174963",
+      "updated_at": "2026-12-15T17:30:20-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-10-16T17:42:19.426555",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8356917",
+      "company": "Stripe",
+      "title": "Staff Security Engineer, Abuse Control",
+      "location": "Barcelona",
+      "department": "8611 Security Analytics",
+      "url": "https://stripe.com/jobs/search?gh_jid=8356917",
       "updated_at": "2026-12-15T17:30:20-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
@@ -10177,27 +10192,12 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8174963",
+      "id": "gh_stripe_8356912",
       "company": "Stripe",
       "title": "Staff Security Engineer, Abuse Control",
-      "location": "Dublin",
+      "location": "Bucharest",
       "department": "8611 Security Analytics",
-      "url": "https://stripe.com/jobs/search?gh_jid=8174963",
-      "updated_at": "2026-12-15T17:30:20-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
-      "is_new": false
-    },
-    {
-      "id": "gh_stripe_8356917",
-      "company": "Stripe",
-      "title": "Staff Security Engineer, Abuse Control",
-      "location": "Barcelona",
-      "department": "8611 Security Analytics",
-      "url": "https://stripe.com/jobs/search?gh_jid=8356917",
+      "url": "https://stripe.com/jobs/search?gh_jid=8356912",
       "updated_at": "2026-12-15T17:30:20-05:00",
       "domain": "FinTech & Digital Payments",
       "origin": "Global Titan",
@@ -10537,21 +10537,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8326579",
-      "company": "Stripe",
-      "title": "Strategy and Analytics Business Partner",
-      "location": "Dublin, Ireland",
-      "department": "8124 Seller Systems",
-      "url": "https://stripe.com/jobs/search?gh_jid=8326579",
-      "updated_at": "2026-12-15T17:30:29-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-04T13:31:16.303706",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_7813411",
       "company": "Stripe",
       "title": "Strategy and Analytics Business Partner",
@@ -10564,6 +10549,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-11-17T15:14:30.756948",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8326579",
+      "company": "Stripe",
+      "title": "Strategy and Analytics Business Partner",
+      "location": "Dublin, Ireland",
+      "department": "8124 Seller Systems",
+      "url": "https://stripe.com/jobs/search?gh_jid=8326579",
+      "updated_at": "2026-12-15T17:30:29-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-04T13:31:16.303706",
       "is_new": false
     },
     {
@@ -10657,21 +10657,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8160699",
-      "company": "Stripe",
-      "title": "Technical Account Manager",
-      "location": "San Francisco",
-      "department": "4130 Technical Account Management, Support & Services - AMER",
-      "url": "https://stripe.com/jobs/search?gh_jid=8160699",
-      "updated_at": "2026-12-15T17:31:45-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8384777",
       "company": "Stripe",
       "title": "Technical Account Manager",
@@ -10684,6 +10669,21 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-12-16T10:39:43.630675",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8160699",
+      "company": "Stripe",
+      "title": "Technical Account Manager",
+      "location": "San Francisco",
+      "department": "4130 Technical Account Management, Support & Services - AMER",
+      "url": "https://stripe.com/jobs/search?gh_jid=8160699",
+      "updated_at": "2026-12-15T17:31:45-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-10-16T17:42:19.426555",
       "is_new": false
     },
     {
@@ -10867,21 +10867,6 @@
       "is_new": false
     },
     {
-      "id": "gh_stripe_8163183",
-      "company": "Stripe",
-      "title": "Technical Recruiter (Fixed Term Contract)",
-      "location": "TOR",
-      "department": "6520 Recruiting",
-      "url": "https://stripe.com/jobs/search?gh_jid=8163183",
-      "updated_at": "2026-12-15T17:31:45-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-12-10T12:14:09.707307",
-      "is_new": false
-    },
-    {
       "id": "gh_stripe_8154525",
       "company": "Stripe",
       "title": "Technical Recruiter (Fixed Term Contract)",
@@ -10897,6 +10882,21 @@
       "is_new": false
     },
     {
+      "id": "gh_stripe_8163183",
+      "company": "Stripe",
+      "title": "Technical Recruiter (Fixed Term Contract)",
+      "location": "TOR",
+      "department": "6520 Recruiting",
+      "url": "https://stripe.com/jobs/search?gh_jid=8163183",
+      "updated_at": "2026-12-15T17:31:45-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-10T12:14:09.707307",
+      "is_new": false
+    },
+    {
       "id": "gh_stripe_8404144",
       "company": "Stripe",
       "title": "Technical Recruiter, OpenRouter (Fixed Term)",
@@ -10909,6 +10909,36 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-11-20T23:30:26.001359",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_8368656",
+      "company": "Stripe",
+      "title": "Technical Solutions Engineer",
+      "location": "Singapore",
+      "department": "4150 Technical Support",
+      "url": "https://stripe.com/jobs/search?gh_jid=8368656",
+      "updated_at": "2026-12-15T17:30:32-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-13T13:41:24.434327",
+      "is_new": false
+    },
+    {
+      "id": "gh_stripe_7377101",
+      "company": "Stripe",
+      "title": "Technical Solutions Engineer",
+      "location": "Seattle, WA, Remote-US",
+      "department": "4150 Technical Support",
+      "url": "https://stripe.com/jobs/search?gh_jid=7377101",
+      "updated_at": "2026-12-15T17:31:42-05:00",
+      "domain": "FinTech & Digital Payments",
+      "origin": "Global Titan",
+      "company_rating": 4.2,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-11T23:53:01.536453",
       "is_new": false
     },
     {
@@ -10939,36 +10969,6 @@
       "company_rating": 4.2,
       "ats": "Greenhouse",
       "first_seen": "2026-11-18T14:51:14.232202",
-      "is_new": false
-    },
-    {
-      "id": "gh_stripe_7377101",
-      "company": "Stripe",
-      "title": "Technical Solutions Engineer",
-      "location": "Seattle, WA, Remote-US",
-      "department": "4150 Technical Support",
-      "url": "https://stripe.com/jobs/search?gh_jid=7377101",
-      "updated_at": "2026-12-15T17:31:42-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-11T23:53:01.536453",
-      "is_new": false
-    },
-    {
-      "id": "gh_stripe_8368656",
-      "company": "Stripe",
-      "title": "Technical Solutions Engineer",
-      "location": "Singapore",
-      "department": "4150 Technical Support",
-      "url": "https://stripe.com/jobs/search?gh_jid=8368656",
-      "updated_at": "2026-12-15T17:30:32-05:00",
-      "domain": "FinTech & Digital Payments",
-      "origin": "Global Titan",
-      "company_rating": 4.2,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-13T13:41:24.434327",
       "is_new": false
     },
     {
@@ -27517,21 +27517,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8415455",
-      "company": "Cloudflare",
-      "title": "Business Development Representative",
-      "location": "Hybrid",
-      "department": "BDR",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8415455?gh_jid=8415455",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-12-01T08:13:18.171655",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8288902",
       "company": "Cloudflare",
       "title": "Business Development Representative",
@@ -27544,6 +27529,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-10-16T17:42:19.426555",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8415455",
+      "company": "Cloudflare",
+      "title": "Business Development Representative",
+      "location": "Hybrid",
+      "department": "BDR",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8415455?gh_jid=8415455",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-01T08:13:18.171655",
       "is_new": false
     },
     {
@@ -27862,12 +27862,12 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8400328",
+      "id": "gh_cloudflare_8400327",
       "company": "Cloudflare",
       "title": "Customer Engineering Manager",
-      "location": "Remote Mexico",
+      "location": "Hybrid",
       "department": "Solution Engineering",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8400328?gh_jid=8400328",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8400327?gh_jid=8400327",
       "updated_at": "2026-12-16T00:02:51-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
@@ -27877,12 +27877,12 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8400327",
+      "id": "gh_cloudflare_8400328",
       "company": "Cloudflare",
       "title": "Customer Engineering Manager",
-      "location": "Hybrid",
+      "location": "Remote Mexico",
       "department": "Solution Engineering",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8400327?gh_jid=8400327",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8400328?gh_jid=8400328",
       "updated_at": "2026-12-16T00:02:51-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
@@ -28282,21 +28282,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8383781",
-      "company": "Cloudflare",
-      "title": "Director, Growth Sales (AI & Digital Natives)",
-      "location": "Hybrid",
-      "department": "Mid Market",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8383781?gh_jid=8383781",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-14T04:14:06.536636",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8444213",
       "company": "Cloudflare",
       "title": "Director, Growth Sales (AI & Digital Natives)",
@@ -28309,6 +28294,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-12-08T05:58:21.593735",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8383781",
+      "company": "Cloudflare",
+      "title": "Director, Growth Sales (AI & Digital Natives)",
+      "location": "Hybrid",
+      "department": "Mid Market",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8383781?gh_jid=8383781",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-14T04:14:06.536636",
       "is_new": false
     },
     {
@@ -28582,12 +28582,12 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8417970",
+      "id": "gh_cloudflare_8417967",
       "company": "Cloudflare",
       "title": "Enterprise Account Executive",
-      "location": "Distributed",
+      "location": "Hybrid",
       "department": "Sales",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8417970?gh_jid=8417970",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8417967?gh_jid=8417967",
       "updated_at": "2026-12-04T14:24:15-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
@@ -28612,12 +28612,12 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8417967",
+      "id": "gh_cloudflare_8417970",
       "company": "Cloudflare",
       "title": "Enterprise Account Executive",
-      "location": "Hybrid",
+      "location": "Distributed",
       "department": "Sales",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8417967?gh_jid=8417967",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8417970?gh_jid=8417970",
       "updated_at": "2026-12-04T14:24:15-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
@@ -28642,6 +28642,21 @@
       "is_new": false
     },
     {
+      "id": "gh_cloudflare_8497404",
+      "company": "Cloudflare",
+      "title": "Enterprise Account Executive, Malaysia",
+      "location": "Hybrid",
+      "department": "Field Sales",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8497404?gh_jid=8497404",
+      "updated_at": "2026-12-20T20:26:52-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-21T03:17:54.372889",
+      "is_new": true
+    },
+    {
       "id": "gh_cloudflare_8350645",
       "company": "Cloudflare",
       "title": "Enterprise Account Executive Mexico",
@@ -28654,21 +28669,6 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-11-06T22:34:04.924696",
-      "is_new": false
-    },
-    {
-      "id": "gh_cloudflare_8332958",
-      "company": "Cloudflare",
-      "title": "Enterprise Account Executive, Philippines",
-      "location": "Hybrid",
-      "department": "Field Sales",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8332958?gh_jid=8332958",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-02T03:37:23.875166",
       "is_new": false
     },
     {
@@ -28717,21 +28717,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8411710",
-      "company": "Cloudflare",
-      "title": "Events Manager, Developer Platform",
-      "location": "Hybrid",
-      "department": "Developer Relations",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-12-03T14:13:16.903563",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8402416",
       "company": "Cloudflare",
       "title": "Events Manager, Developer Platform",
@@ -28744,6 +28729,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-12-02T09:50:27.947904",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8411710",
+      "company": "Cloudflare",
+      "title": "Events Manager, Developer Platform",
+      "location": "Hybrid",
+      "department": "Developer Relations",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-03T14:13:16.903563",
       "is_new": false
     },
     {
@@ -29092,13 +29092,13 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8317920",
+      "id": "gh_cloudflare_8317970",
       "company": "Cloudflare",
       "title": "Inside Sales Representative",
       "location": "Hybrid",
       "department": "Sales",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8317920?gh_jid=8317920",
-      "updated_at": "2026-12-04T14:24:15-05:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8317970?gh_jid=8317970",
+      "updated_at": "2026-12-16T06:55:27-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
       "company_rating": 4.3,
@@ -29107,13 +29107,13 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8317970",
+      "id": "gh_cloudflare_8317920",
       "company": "Cloudflare",
       "title": "Inside Sales Representative",
       "location": "Hybrid",
       "department": "Sales",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8317970?gh_jid=8317970",
-      "updated_at": "2026-12-16T06:55:27-05:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8317920?gh_jid=8317920",
+      "updated_at": "2026-12-04T14:24:15-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
       "company_rating": 4.3,
@@ -29392,6 +29392,21 @@
       "is_new": false
     },
     {
+      "id": "gh_cloudflare_8497397",
+      "company": "Cloudflare",
+      "title": "Named Account Executive, Malaysia",
+      "location": "Hybrid",
+      "department": "Field Sales",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8497397?gh_jid=8497397",
+      "updated_at": "2026-12-20T20:26:54-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-21T03:17:54.372889",
+      "is_new": true
+    },
+    {
       "id": "gh_cloudflare_8414208",
       "company": "Cloudflare",
       "title": "Named Account Executive, Norway & Finland",
@@ -29404,21 +29419,6 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-11-27T15:52:41.538509",
-      "is_new": false
-    },
-    {
-      "id": "gh_cloudflare_8332956",
-      "company": "Cloudflare",
-      "title": "Named Account Executive, Philippines",
-      "location": "Hybrid",
-      "department": "Field Sales",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8332956?gh_jid=8332956",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-02T03:37:23.875166",
       "is_new": false
     },
     {
@@ -29557,21 +29557,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8311366",
-      "company": "Cloudflare",
-      "title": "Network Operations Engineer",
-      "location": "Hybrid",
-      "department": "Engineering",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8311366?gh_jid=8311366",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-18T14:51:14.232202",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8311376",
       "company": "Cloudflare",
       "title": "Network Operations Engineer",
@@ -29584,6 +29569,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-10-28T11:52:51.794796",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8311366",
+      "company": "Cloudflare",
+      "title": "Network Operations Engineer",
+      "location": "Hybrid",
+      "department": "Engineering",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8311366?gh_jid=8311366",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-18T14:51:14.232202",
       "is_new": false
     },
     {
@@ -30937,21 +30937,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8392921",
-      "company": "Cloudflare",
-      "title": "Senior Customer Engineer, Digital Natives",
-      "location": "Hybrid",
-      "department": "Solution Engineering",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8392921?gh_jid=8392921",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-30T17:53:28.882626",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8441875",
       "company": "Cloudflare",
       "title": "Senior Customer Engineer, Digital Natives",
@@ -30964,6 +30949,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-12-03T14:13:16.903563",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8392921",
+      "company": "Cloudflare",
+      "title": "Senior Customer Engineer, Digital Natives",
+      "location": "Hybrid",
+      "department": "Solution Engineering",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8392921?gh_jid=8392921",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-30T17:53:28.882626",
       "is_new": false
     },
     {
@@ -31357,12 +31357,12 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_7530475",
+      "id": "gh_cloudflare_8131833",
       "company": "Cloudflare",
       "title": "Senior Customer Engineer, Public Sector Federal",
       "location": "Hybrid",
       "department": "Solution Engineering",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/7530475?gh_jid=7530475",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8131833?gh_jid=8131833",
       "updated_at": "2026-12-04T14:24:15-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
@@ -31372,12 +31372,12 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8131833",
+      "id": "gh_cloudflare_7530475",
       "company": "Cloudflare",
       "title": "Senior Customer Engineer, Public Sector Federal",
       "location": "Hybrid",
       "department": "Solution Engineering",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8131833?gh_jid=8131833",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/7530475?gh_jid=7530475",
       "updated_at": "2026-12-04T14:24:15-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
@@ -31912,36 +31912,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8476869",
-      "company": "Cloudflare",
-      "title": "Senior Forward Deployed Engineer",
-      "location": "Hybrid",
-      "department": "Developer Relations",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8476869?gh_jid=8476869",
-      "updated_at": "2026-12-15T06:51:34-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-12-15T18:46:33.553622",
-      "is_new": false
-    },
-    {
-      "id": "gh_cloudflare_8385867",
-      "company": "Cloudflare",
-      "title": "Senior Forward Deployed Engineer",
-      "location": "Hybrid",
-      "department": "Developer Relations",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-13T23:03:42.378240",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8173707",
       "company": "Cloudflare",
       "title": "Senior Forward Deployed Engineer",
@@ -31969,6 +31939,36 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-10-16T17:42:19.426555",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8476869",
+      "company": "Cloudflare",
+      "title": "Senior Forward Deployed Engineer",
+      "location": "Hybrid",
+      "department": "Developer Relations",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8476869?gh_jid=8476869",
+      "updated_at": "2026-12-15T06:51:34-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-15T18:46:33.553622",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8385867",
+      "company": "Cloudflare",
+      "title": "Senior Forward Deployed Engineer",
+      "location": "Hybrid",
+      "department": "Developer Relations",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-13T23:03:42.378240",
       "is_new": false
     },
     {
@@ -32497,21 +32497,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8089141",
-      "company": "Cloudflare",
-      "title": "Senior Named Account Executive (AI & Digital Natives)",
-      "location": "Hybrid",
-      "department": "Field Sales",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8089141?gh_jid=8089141",
-      "updated_at": "2026-12-16T00:02:49-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8275432",
       "company": "Cloudflare",
       "title": "Senior Named Account Executive (AI & Digital Natives)",
@@ -32524,6 +32509,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-11-24T03:38:55.454572",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8089141",
+      "company": "Cloudflare",
+      "title": "Senior Named Account Executive (AI & Digital Natives)",
+      "location": "Hybrid",
+      "department": "Field Sales",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8089141?gh_jid=8089141",
+      "updated_at": "2026-12-16T00:02:49-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-10-16T17:42:19.426555",
       "is_new": false
     },
     {
@@ -34972,21 +34972,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8376042",
-      "company": "Cloudflare",
-      "title": "Strategic Account Director, Developer Platform",
-      "location": "Hybrid",
-      "department": "Developer Relations",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8376042?gh_jid=8376042",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-26T16:04:17.880039",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8375925",
       "company": "Cloudflare",
       "title": "Strategic Account Director, Developer Platform",
@@ -34999,6 +34984,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-11-18T23:43:31.357870",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8376042",
+      "company": "Cloudflare",
+      "title": "Strategic Account Director, Developer Platform",
+      "location": "Hybrid",
+      "department": "Developer Relations",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8376042?gh_jid=8376042",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-26T16:04:17.880039",
       "is_new": false
     },
     {
@@ -35377,6 +35377,21 @@
       "is_new": false
     },
     {
+      "id": "gh_cloudflare_8229998",
+      "company": "Cloudflare",
+      "title": "Technical Support Engineer, Zero Trust",
+      "location": "In-Office",
+      "department": "Customer Support",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8229998?gh_jid=8229998",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-10-16T17:42:19.426555",
+      "is_new": false
+    },
+    {
       "id": "gh_cloudflare_8352969",
       "company": "Cloudflare",
       "title": "Technical Support Engineer, Zero Trust",
@@ -35407,21 +35422,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8229998",
-      "company": "Cloudflare",
-      "title": "Technical Support Engineer, Zero Trust",
-      "location": "In-Office",
-      "department": "Customer Support",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8229998?gh_jid=8229998",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8438792",
       "company": "Cloudflare",
       "title": "Technical Writer",
@@ -35437,21 +35437,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8384276",
-      "company": "Cloudflare",
-      "title": "Territory Account Executive",
-      "location": "Hybrid",
-      "department": "Mid Market",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-13T23:03:42.378240",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8109271",
       "company": "Cloudflare",
       "title": "Territory Account Executive",
@@ -35464,6 +35449,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-10-16T17:42:19.426555",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8384276",
+      "company": "Cloudflare",
+      "title": "Territory Account Executive",
+      "location": "Hybrid",
+      "department": "Mid Market",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-13T23:03:42.378240",
       "is_new": false
     },
     {
