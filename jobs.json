@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_synced": "2026-12-25T03:57:37.426604",
-    "total_jobs": 2676,
+    "last_synced": "2026-12-25T12:52:25.851823",
+    "total_jobs": 2675,
     "total_companies_tracked": 30,
     "new_jobs_count": 0
   },
@@ -31237,18 +31237,18 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8476869",
+      "id": "gh_cloudflare_8173707",
       "company": "Cloudflare",
       "title": "Senior Forward Deployed Engineer",
       "location": "Hybrid",
       "department": "Developer Relations",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8476869?gh_jid=8476869",
-      "updated_at": "2026-12-15T06:51:34-05:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8173707?gh_jid=8173707",
+      "updated_at": "2026-12-04T14:24:15-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
       "company_rating": 4.3,
       "ats": "Greenhouse",
-      "first_seen": "2026-12-15T18:46:33.553622",
+      "first_seen": "2026-10-16T17:42:19.426555",
       "is_new": false
     },
     {
@@ -31267,18 +31267,18 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8173707",
+      "id": "gh_cloudflare_8476869",
       "company": "Cloudflare",
       "title": "Senior Forward Deployed Engineer",
       "location": "Hybrid",
       "department": "Developer Relations",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8173707?gh_jid=8173707",
-      "updated_at": "2026-12-04T14:24:15-05:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8476869?gh_jid=8476869",
+      "updated_at": "2026-12-15T06:51:34-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
       "company_rating": 4.3,
       "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
+      "first_seen": "2026-12-15T18:46:33.553622",
       "is_new": false
     },
     {
@@ -33667,21 +33667,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8373969",
-      "company": "Cloudflare",
-      "title": "Senior Territory Account Executive (Kansas City)",
-      "location": "Distributed",
-      "department": "Field Sales",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8373969?gh_jid=8373969",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-11T23:53:01.536453",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8323824",
       "company": "Cloudflare",
       "title": "Senior Territory Account Executive, Korea",
@@ -34672,21 +34657,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8384276",
-      "company": "Cloudflare",
-      "title": "Territory Account Executive",
-      "location": "Hybrid",
-      "department": "Mid Market",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-13T23:03:42.378240",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8109271",
       "company": "Cloudflare",
       "title": "Territory Account Executive",
@@ -34699,6 +34669,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-10-16T17:42:19.426555",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8384276",
+      "company": "Cloudflare",
+      "title": "Territory Account Executive",
+      "location": "Hybrid",
+      "department": "Mid Market",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-13T23:03:42.378240",
       "is_new": false
     },
     {
