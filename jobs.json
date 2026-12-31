@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_synced": "2026-12-31T04:28:46.457117",
-    "total_jobs": 2626,
+    "last_synced": "2026-12-31T13:42:14.295524",
+    "total_jobs": 2611,
     "total_companies_tracked": 30,
-    "new_jobs_count": 1
+    "new_jobs_count": 0
   },
   "jobs": [
     {
@@ -15769,7 +15769,7 @@
       "company_rating": 4.4,
       "ats": "Greenhouse",
       "first_seen": "2026-12-31T04:28:46.457117",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "gh_databricks_8557075002",
@@ -26707,12 +26707,12 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8400328",
+      "id": "gh_cloudflare_8400327",
       "company": "Cloudflare",
       "title": "Customer Engineering Manager",
-      "location": "Remote Mexico",
+      "location": "Hybrid",
       "department": "Solution Engineering",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8400328?gh_jid=8400328",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8400327?gh_jid=8400327",
       "updated_at": "2026-12-23T14:31:09-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
@@ -26722,12 +26722,12 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8400327",
+      "id": "gh_cloudflare_8400328",
       "company": "Cloudflare",
       "title": "Customer Engineering Manager",
-      "location": "Hybrid",
+      "location": "Remote Mexico",
       "department": "Solution Engineering",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8400327?gh_jid=8400327",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8400328?gh_jid=8400328",
       "updated_at": "2026-12-23T14:31:09-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
@@ -27082,21 +27082,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8444213",
-      "company": "Cloudflare",
-      "title": "Director, Growth Sales (AI & Digital Natives)",
-      "location": "Hybrid",
-      "department": "Mid Market",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8444213?gh_jid=8444213",
-      "updated_at": "2026-12-07T22:28:03-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-12-08T05:58:21.593735",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8383781",
       "company": "Cloudflare",
       "title": "Director, Growth Sales (AI & Digital Natives)",
@@ -27109,6 +27094,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-11-14T04:14:06.536636",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8444213",
+      "company": "Cloudflare",
+      "title": "Director, Growth Sales (AI & Digital Natives)",
+      "location": "Hybrid",
+      "department": "Mid Market",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8444213?gh_jid=8444213",
+      "updated_at": "2026-12-07T22:28:03-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-08T05:58:21.593735",
       "is_new": false
     },
     {
@@ -27193,7 +27193,7 @@
       "location": "Hybrid",
       "department": "Engineering",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801",
-      "updated_at": "2026-12-04T14:24:15-05:00",
+      "updated_at": "2026-12-31T06:42:04-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
       "company_rating": 4.3,
@@ -27292,6 +27292,21 @@
       "is_new": false
     },
     {
+      "id": "gh_cloudflare_8417977",
+      "company": "Cloudflare",
+      "title": "Enterprise Account Executive",
+      "location": "Distributed",
+      "department": "Sales",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8417977?gh_jid=8417977",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-26T01:21:18.461414",
+      "is_new": false
+    },
+    {
       "id": "gh_cloudflare_8417981",
       "company": "Cloudflare",
       "title": "Enterprise Account Executive",
@@ -27337,12 +27352,12 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8417977",
+      "id": "gh_cloudflare_8417984",
       "company": "Cloudflare",
       "title": "Enterprise Account Executive",
       "location": "Distributed",
       "department": "Sales",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8417977?gh_jid=8417977",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8417984?gh_jid=8417984",
       "updated_at": "2026-12-04T14:24:15-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
@@ -27373,21 +27388,6 @@
       "location": "Hybrid",
       "department": "Sales",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8417967?gh_jid=8417967",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-26T01:21:18.461414",
-      "is_new": false
-    },
-    {
-      "id": "gh_cloudflare_8417984",
-      "company": "Cloudflare",
-      "title": "Enterprise Account Executive",
-      "location": "Distributed",
-      "department": "Sales",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8417984?gh_jid=8417984",
       "updated_at": "2026-12-04T14:24:15-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
@@ -27487,21 +27487,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8411710",
-      "company": "Cloudflare",
-      "title": "Events Manager, Developer Platform",
-      "location": "Hybrid",
-      "department": "Developer Relations",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-12-03T14:13:16.903563",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8402416",
       "company": "Cloudflare",
       "title": "Events Manager, Developer Platform",
@@ -27514,6 +27499,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-12-02T09:50:27.947904",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8411710",
+      "company": "Cloudflare",
+      "title": "Events Manager, Developer Platform",
+      "location": "Hybrid",
+      "department": "Developer Relations",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-03T14:13:16.903563",
       "is_new": false
     },
     {
@@ -28192,21 +28192,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8476762",
-      "company": "Cloudflare",
-      "title": "Network Deployment Engineer",
-      "location": "Hybrid",
-      "department": "Infrastructure",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8476762?gh_jid=8476762",
-      "updated_at": "2026-12-16T11:17:40-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-12-16T20:37:52.484308",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8099671",
       "company": "Cloudflare",
       "title": "Network Deployment Engineer",
@@ -28222,33 +28207,33 @@
       "is_new": false
     },
     {
+      "id": "gh_cloudflare_8476762",
+      "company": "Cloudflare",
+      "title": "Network Deployment Engineer",
+      "location": "Hybrid",
+      "department": "Infrastructure",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8476762?gh_jid=8476762",
+      "updated_at": "2026-12-16T11:17:40-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-12-16T20:37:52.484308",
+      "is_new": false
+    },
+    {
       "id": "gh_cloudflare_8088046",
       "company": "Cloudflare",
       "title": "Network Deployment Engineer - APJC",
       "location": "Hybrid",
       "department": "Infrastructure",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8088046?gh_jid=8088046",
-      "updated_at": "2026-12-04T14:24:15-05:00",
+      "updated_at": "2026-12-31T04:25:17-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-10-16T17:42:19.426555",
-      "is_new": false
-    },
-    {
-      "id": "gh_cloudflare_8407666",
-      "company": "Cloudflare",
-      "title": "Network Engineer",
-      "location": "Hybrid",
-      "department": "Engineering",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-25T16:32:04.781396",
       "is_new": false
     },
     {
@@ -28264,6 +28249,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-12-02T09:50:27.947904",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8407666",
+      "company": "Cloudflare",
+      "title": "Network Engineer",
+      "location": "Hybrid",
+      "department": "Engineering",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-25T16:32:04.781396",
       "is_new": false
     },
     {
@@ -30007,12 +30007,12 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_7530475",
+      "id": "gh_cloudflare_8131833",
       "company": "Cloudflare",
       "title": "Senior Customer Engineer, Public Sector Federal",
       "location": "Hybrid",
       "department": "Solution Engineering",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/7530475?gh_jid=7530475",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8131833?gh_jid=8131833",
       "updated_at": "2026-12-04T14:24:15-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
@@ -30022,12 +30022,12 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8131833",
+      "id": "gh_cloudflare_7530475",
       "company": "Cloudflare",
       "title": "Senior Customer Engineer, Public Sector Federal",
       "location": "Hybrid",
       "department": "Solution Engineering",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8131833?gh_jid=8131833",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/7530475?gh_jid=7530475",
       "updated_at": "2026-12-04T14:24:15-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
@@ -30532,18 +30532,18 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8173707",
+      "id": "gh_cloudflare_8385867",
       "company": "Cloudflare",
       "title": "Senior Forward Deployed Engineer",
       "location": "Hybrid",
       "department": "Developer Relations",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8173707?gh_jid=8173707",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
       "updated_at": "2026-12-04T14:24:15-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
       "company_rating": 4.3,
       "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
+      "first_seen": "2026-11-13T23:03:42.378240",
       "is_new": false
     },
     {
@@ -30562,12 +30562,12 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8265704",
+      "id": "gh_cloudflare_8173707",
       "company": "Cloudflare",
       "title": "Senior Forward Deployed Engineer",
       "location": "Hybrid",
       "department": "Developer Relations",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8265704?gh_jid=8265704",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8173707?gh_jid=8173707",
       "updated_at": "2026-12-04T14:24:15-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
@@ -30577,27 +30577,27 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8385867",
-      "company": "Cloudflare",
-      "title": "Senior Forward Deployed Engineer",
-      "location": "Hybrid",
-      "department": "Developer Relations",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-13T23:03:42.378240",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8206674",
       "company": "Cloudflare",
       "title": "Senior Forward Deployed Engineer",
       "location": "Hybrid",
       "department": "Developer Relations",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8206674?gh_jid=8206674",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-10-16T17:42:19.426555",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8265704",
+      "company": "Cloudflare",
+      "title": "Senior Forward Deployed Engineer",
+      "location": "Hybrid",
+      "department": "Developer Relations",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8265704?gh_jid=8265704",
       "updated_at": "2026-12-04T14:24:15-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
@@ -31102,21 +31102,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8089141",
-      "company": "Cloudflare",
-      "title": "Senior Named Account Executive (AI & Digital Natives)",
-      "location": "Hybrid",
-      "department": "Field Sales",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8089141?gh_jid=8089141",
-      "updated_at": "2026-12-16T00:02:49-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8275432",
       "company": "Cloudflare",
       "title": "Senior Named Account Executive (AI & Digital Natives)",
@@ -31129,6 +31114,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-11-24T03:38:55.454572",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8089141",
+      "company": "Cloudflare",
+      "title": "Senior Named Account Executive (AI & Digital Natives)",
+      "location": "Hybrid",
+      "department": "Field Sales",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8089141?gh_jid=8089141",
+      "updated_at": "2026-12-16T00:02:49-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-10-16T17:42:19.426555",
       "is_new": false
     },
     {
@@ -33502,21 +33502,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8376042",
-      "company": "Cloudflare",
-      "title": "Strategic Account Director, Developer Platform",
-      "location": "Hybrid",
-      "department": "Developer Relations",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8376042?gh_jid=8376042",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-26T16:04:17.880039",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8375925",
       "company": "Cloudflare",
       "title": "Strategic Account Director, Developer Platform",
@@ -33532,18 +33517,18 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8495252",
+      "id": "gh_cloudflare_8376042",
       "company": "Cloudflare",
-      "title": "Strategic Partnerships Manager",
+      "title": "Strategic Account Director, Developer Platform",
       "location": "Hybrid",
-      "department": "Strategy",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8495252?gh_jid=8495252",
-      "updated_at": "2026-12-21T10:51:30-05:00",
+      "department": "Developer Relations",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8376042?gh_jid=8376042",
+      "updated_at": "2026-12-04T14:24:15-05:00",
       "domain": "AI, Systems & Infrastructure",
       "origin": "Global Titan",
       "company_rating": 4.3,
       "ats": "Greenhouse",
-      "first_seen": "2026-12-21T23:55:47.158741",
+      "first_seen": "2026-11-26T16:04:17.880039",
       "is_new": false
     },
     {
@@ -33802,21 +33787,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8494821",
-      "company": "Cloudflare",
-      "title": "Systems Reliability Engineer (SRE), Edge",
-      "location": "Hybrid",
-      "department": "Engineering",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821",
-      "updated_at": "2026-12-21T13:27:11-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-12-21T23:55:47.158741",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8485088",
       "company": "Cloudflare",
       "title": "Technical Accounting Analyst (Infrastructure)",
@@ -33892,21 +33862,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8229998",
-      "company": "Cloudflare",
-      "title": "Technical Support Engineer, Zero Trust",
-      "location": "In-Office",
-      "department": "Customer Support",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8229998?gh_jid=8229998",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-10-16T17:42:19.426555",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8329758",
       "company": "Cloudflare",
       "title": "Technical Support Engineer, Zero Trust",
@@ -33919,6 +33874,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-10-30T03:42:37.127897",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8229998",
+      "company": "Cloudflare",
+      "title": "Technical Support Engineer, Zero Trust",
+      "location": "In-Office",
+      "department": "Customer Support",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8229998?gh_jid=8229998",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-10-16T17:42:19.426555",
       "is_new": false
     },
     {
@@ -33937,21 +33907,6 @@
       "is_new": false
     },
     {
-      "id": "gh_cloudflare_8384276",
-      "company": "Cloudflare",
-      "title": "Territory Account Executive",
-      "location": "Hybrid",
-      "department": "Mid Market",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276",
-      "updated_at": "2026-12-04T14:24:15-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-13T23:03:42.378240",
-      "is_new": false
-    },
-    {
       "id": "gh_cloudflare_8109271",
       "company": "Cloudflare",
       "title": "Territory Account Executive",
@@ -33964,6 +33919,21 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-10-16T17:42:19.426555",
+      "is_new": false
+    },
+    {
+      "id": "gh_cloudflare_8384276",
+      "company": "Cloudflare",
+      "title": "Territory Account Executive",
+      "location": "Hybrid",
+      "department": "Mid Market",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276",
+      "updated_at": "2026-12-04T14:24:15-05:00",
+      "domain": "AI, Systems & Infrastructure",
+      "origin": "Global Titan",
+      "company_rating": 4.3,
+      "ats": "Greenhouse",
+      "first_seen": "2026-11-13T23:03:42.378240",
       "is_new": false
     },
     {
@@ -34234,21 +34204,6 @@
       "company_rating": 4.3,
       "ats": "Greenhouse",
       "first_seen": "2026-11-03T00:14:13.915579",
-      "is_new": false
-    },
-    {
-      "id": "gh_cloudflare_8382884",
-      "company": "Cloudflare",
-      "title": "Workplace Operations Manager \u2013 Singapore",
-      "location": "In-Office",
-      "department": "People & Places",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8382884?gh_jid=8382884",
-      "updated_at": "2026-12-16T00:02:51-05:00",
-      "domain": "AI, Systems & Infrastructure",
-      "origin": "Global Titan",
-      "company_rating": 4.3,
-      "ats": "Greenhouse",
-      "first_seen": "2026-11-18T00:15:53.781955",
       "is_new": false
     },
     {
@@ -39214,186 +39169,6 @@
       "company_rating": 4.4,
       "ats": "Greenhouse",
       "first_seen": "2026-11-11T13:16:49.654307",
-      "is_new": false
-    },
-    {
-      "id": "lev_cred_d2c9fa0b-b0c2-455c-97fe-36b7c1918716",
-      "company": "CRED",
-      "title": "area collections manager -jaipur - Recoveries",
-      "location": "multiple",
-      "department": "Prefr",
-      "url": "https://jobs.lever.co/cred/d2c9fa0b-b0c2-455c-97fe-36b7c1918716",
-      "updated_at": "2026-11-26T06:49:37.902000",
-      "domain": "FinTech & Digital Payments",
-      "origin": "India-Founded",
-      "company_rating": 4.1,
-      "ats": "Lever",
-      "first_seen": "2026-12-21T13:52:53.935791",
-      "is_new": false
-    },
-    {
-      "id": "lev_cred_af4cc539-ea8b-4405-8067-2d7d729c9759",
-      "company": "CRED",
-      "title": "area collections manager chennai- flows",
-      "location": "tamil nadu",
-      "department": "Prefr",
-      "url": "https://jobs.lever.co/cred/af4cc539-ea8b-4405-8067-2d7d729c9759",
-      "updated_at": "2026-08-21T10:33:21.605000",
-      "domain": "FinTech & Digital Payments",
-      "origin": "India-Founded",
-      "company_rating": 4.1,
-      "ats": "Lever",
-      "first_seen": "2026-11-27T01:19:35.280566",
-      "is_new": false
-    },
-    {
-      "id": "lev_cred_8b535f0b-1c68-4982-95b0-91f9edb5945e",
-      "company": "CRED",
-      "title": "area collections manager hyderabad -flows",
-      "location": "hyderabad",
-      "department": "Prefr",
-      "url": "https://jobs.lever.co/cred/8b535f0b-1c68-4982-95b0-91f9edb5945e",
-      "updated_at": "2026-08-21T10:29:25.885000",
-      "domain": "FinTech & Digital Payments",
-      "origin": "India-Founded",
-      "company_rating": 4.1,
-      "ats": "Lever",
-      "first_seen": "2026-11-27T01:19:35.280566",
-      "is_new": false
-    },
-    {
-      "id": "lev_cred_5c6aa139-326a-4bc4-9990-76786a2a202a",
-      "company": "CRED",
-      "title": "area collections manager lucknow - flows",
-      "location": "lucknow",
-      "department": "Prefr",
-      "url": "https://jobs.lever.co/cred/5c6aa139-326a-4bc4-9990-76786a2a202a",
-      "updated_at": "2026-11-11T10:26:51.650000",
-      "domain": "FinTech & Digital Payments",
-      "origin": "India-Founded",
-      "company_rating": 4.1,
-      "ats": "Lever",
-      "first_seen": "2026-12-17T12:08:07.574817",
-      "is_new": false
-    },
-    {
-      "id": "lev_cred_f00e9977-9605-434e-952e-2d08377191d9",
-      "company": "CRED",
-      "title": "area collections manager, vijaywada (recoveries)",
-      "location": "Vijaywada, Andhra Pradesh",
-      "department": "Prefr",
-      "url": "https://jobs.lever.co/cred/f00e9977-9605-434e-952e-2d08377191d9",
-      "updated_at": "2026-12-17T09:15:42.489000",
-      "domain": "FinTech & Digital Payments",
-      "origin": "India-Founded",
-      "company_rating": 4.1,
-      "ats": "Lever",
-      "first_seen": "2026-12-21T13:52:53.935791",
-      "is_new": false
-    },
-    {
-      "id": "lev_cred_d35908c1-4a6f-409b-9312-75acb103d83d",
-      "company": "CRED",
-      "title": "CRED store- growth and traffic",
-      "location": "bengaluru",
-      "department": "store",
-      "url": "https://jobs.lever.co/cred/d35908c1-4a6f-409b-9312-75acb103d83d",
-      "updated_at": "2026-12-15T05:35:40.060000",
-      "domain": "FinTech & Digital Payments",
-      "origin": "India-Founded",
-      "company_rating": 4.1,
-      "ats": "Lever",
-      "first_seen": "2026-12-16T10:39:43.630675",
-      "is_new": false
-    },
-    {
-      "id": "lev_cred_913a6616-78c9-4ca3-8c92-67ddea8a80df",
-      "company": "CRED",
-      "title": "fraud analytics engineer",
-      "location": "bengaluru",
-      "department": "data science",
-      "url": "https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df",
-      "updated_at": "2026-11-05T08:36:05.818000",
-      "domain": "FinTech & Digital Payments",
-      "origin": "India-Founded",
-      "company_rating": 4.1,
-      "ats": "Lever",
-      "first_seen": "2026-11-27T01:19:35.280566",
-      "is_new": false
-    },
-    {
-      "id": "lev_cred_7fb37860-3138-4ea7-9a16-06ab8aabd498",
-      "company": "CRED",
-      "title": "influencer marketing",
-      "location": "bengaluru",
-      "department": "marketing",
-      "url": "https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498",
-      "updated_at": "2026-12-18T06:10:18.643000",
-      "domain": "FinTech & Digital Payments",
-      "origin": "India-Founded",
-      "company_rating": 4.1,
-      "ats": "Lever",
-      "first_seen": "2026-12-18T11:48:20.580026",
-      "is_new": false
-    },
-    {
-      "id": "lev_cred_224c14b0-0317-4512-b380-60c8acb2d4c2",
-      "company": "CRED",
-      "title": "issuance growth lead",
-      "location": "bengaluru",
-      "department": "business",
-      "url": "https://jobs.lever.co/cred/224c14b0-0317-4512-b380-60c8acb2d4c2",
-      "updated_at": "2026-10-30T10:01:19.105000",
-      "domain": "FinTech & Digital Payments",
-      "origin": "India-Founded",
-      "company_rating": 4.1,
-      "ats": "Lever",
-      "first_seen": "2026-11-27T01:19:35.280566",
-      "is_new": false
-    },
-    {
-      "id": "lev_cred_35183d20-b929-4d86-a7d5-0ae283171da4",
-      "company": "CRED",
-      "title": "regional collection manager (Delhi) - flows",
-      "location": "delhi",
-      "department": "Prefr",
-      "url": "https://jobs.lever.co/cred/35183d20-b929-4d86-a7d5-0ae283171da4",
-      "updated_at": "2026-12-08T10:40:04.726000",
-      "domain": "FinTech & Digital Payments",
-      "origin": "India-Founded",
-      "company_rating": 4.1,
-      "ats": "Lever",
-      "first_seen": "2026-12-17T12:08:07.574817",
-      "is_new": false
-    },
-    {
-      "id": "lev_cred_2dc58a94-343a-4938-859a-3b7c81863e58",
-      "company": "CRED",
-      "title": "regional collection manager Hyd - recoveries",
-      "location": "hyderabad",
-      "department": "Prefr",
-      "url": "https://jobs.lever.co/cred/2dc58a94-343a-4938-859a-3b7c81863e58",
-      "updated_at": "2026-12-10T13:05:32.521000",
-      "domain": "FinTech & Digital Payments",
-      "origin": "India-Founded",
-      "company_rating": 4.1,
-      "ats": "Lever",
-      "first_seen": "2026-12-17T12:08:07.574817",
-      "is_new": false
-    },
-    {
-      "id": "lev_cred_20ff5ed8-7186-430f-a56f-8f1fac83b0c3",
-      "company": "CRED",
-      "title": "regional collection manager hyderabad - flows",
-      "location": "hyderabad",
-      "department": "Prefr",
-      "url": "https://jobs.lever.co/cred/20ff5ed8-7186-430f-a56f-8f1fac83b0c3",
-      "updated_at": "2026-12-01T08:51:45.474000",
-      "domain": "FinTech & Digital Payments",
-      "origin": "India-Founded",
-      "company_rating": 4.1,
-      "ats": "Lever",
-      "first_seen": "2026-12-17T12:08:07.574817",
       "is_new": false
     }
   ]
